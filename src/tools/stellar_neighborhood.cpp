@@ -31,7 +31,9 @@ int main(int argc, char **argv)
     auto res = KNN::search(stars, q, k);
     for (auto &r : res)
     {
-        std::cout << stars[r.index].id << "," << sqrt(r.dist2) << "\n";
+        std::string id = stars[r.index].id;
+        if (id.empty()) id = std::to_string(r.index);
+        std::cout << id << "," << sqrt(r.dist2) << "\n";
     }
     return 0;
 }
