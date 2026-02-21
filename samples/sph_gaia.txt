@@ -1,0 +1,1 @@
+density at first particle = -3.80841e+17

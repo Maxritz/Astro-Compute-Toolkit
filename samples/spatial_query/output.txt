@@ -1,0 +1,1 @@
+Nearest: s0 index=0 dist=0 mag=10

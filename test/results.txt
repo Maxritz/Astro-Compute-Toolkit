@@ -1,0 +1,43 @@
+----- spatial_query -----
+Nearest: s0 index=0 dist=0 mag=10
+----- crossmatch_catalogs -----
+0,0
+0,1
+1,0
+1,1
+1,2
+2,1
+2,2
+2,3
+3,2
+3,3
+3,4
+4,3
+4,4
+5,4
+----- stellar_neighborhood -----
+s2,0
+s1,1
+s3,1
+----- nbody_sim -----
+nbody_sim not implemented yet
+----- orbit_integrate -----
+orbit_integrate not implemented yet
+----- sph_sim -----
+sph_sim not implemented yet
+----- radio_image -----
+radio_image not implemented yet
+----- light_curve_analyze -----
+light_curve_analyze not implemented yet
+----- image_subtract_tool -----
+image_subtract not implemented yet
+----- transient_detect -----
+transient_detect not implemented yet
+----- cmb_power_spectrum -----
+cmb_power_spectrum not implemented yet
+----- gw_match_filter -----
+gw_match_filter not implemented yet
+----- catalog_viewer -----
+catalog_viewer not implemented yet
+----- benchmark -----
+Usage: benchmark <stars.csv> [k]
